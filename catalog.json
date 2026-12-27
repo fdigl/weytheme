@@ -1,0 +1,755 @@
+{
+  "format": 1,
+  "looks": [
+    {
+      "id": "weyland",
+      "name": "Weyland",
+      "version": "1.1.2",
+      "author": "fdigl",
+      "summary": "Weyland, grown up: smoked glass, and card art that melts into every message.",
+      "needs": "0.6.0",
+      "description": "Full rebuilds the chat as one glass column. The newest message shows the character's whole card art, melting into the text, and older ones keep a smaller picture. Phones get a full-screen chat and a scene view. Lite is the look WT has always had.",
+      "updated": "2026-12-27",
+      "tags": [
+        "dark",
+        "red",
+        "full layout"
+      ],
+      "changes": [
+        {
+          "version": "1.1.2",
+          "notes": [
+            "A smaller file"
+          ]
+        },
+        {
+          "version": "1.1.1",
+          "notes": [
+            "The chat narrows for two characters on wide screens"
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "notes": [
+            "Works in the Discord layout, in Weyland red",
+            "Room for a second character, on wide screens and on phones"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "notes": [
+            "First version, with Full and Lite"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "name": "Geist",
+          "by": "Vercel",
+          "license": "SIL Open Font License 1.1"
+        }
+      ],
+      "code": true,
+      "size": 203312,
+      "sha256": "f0a9aa0f63820a70553d4390644a7e8aa56aa512253829ec7666efeba027727d",
+      "url": "weyland.weytheme",
+      "versions": [
+        {
+          "label": "Full",
+          "theme": "Weyland Full",
+          "preview": "previews/weyland-1.webp",
+          "scene": "campus grounds.avif",
+          "paper": "#151011",
+          "ink": "#f7f1ef",
+          "paint": "#ff6a60",
+          "lines": [
+            "okay, who let us look this good",
+            "new house, same us :D"
+          ]
+        },
+        {
+          "label": "Lite",
+          "theme": "Weyland",
+          "preview": "previews/weyland-2.webp",
+          "scene": "campus grounds.avif",
+          "paper": "#2a1315",
+          "ink": "#fdeedd",
+          "paint": "#e8685f",
+          "lines": [
+            "the original. never goes out of style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weyland-crossing",
+      "name": "Weyland Crossing",
+      "version": "1.0.0",
+      "author": "fdigl",
+      "summary": "A cozy island look for day and night, with an island clock and name tags.",
+      "updated": "2026-12-24",
+      "tags": [
+        "cozy",
+        "light",
+        "night"
+      ],
+      "credits": [
+        {
+          "name": "Nunito",
+          "by": "The Nunito Project",
+          "license": "SIL Open Font License 1.1"
+        }
+      ],
+      "code": true,
+      "size": 241523,
+      "sha256": "d2faf8d649df548b73414dd4f2010072b125a3172ed2772a9aefab7aa69eca2e",
+      "url": "weyland-crossing.weytheme",
+      "versions": [
+        {
+          "label": "Day",
+          "theme": "Weyland Crossing",
+          "preview": "previews/weyland-crossing-1.webp",
+          "scene": "Small European Town.avif",
+          "paper": "#f1f8f4",
+          "ink": "#20403a",
+          "paint": "#5fd3c0",
+          "lines": [
+            "okay this one's so cozy, i'm gonna cry",
+            "island life arc starts now :D"
+          ]
+        },
+        {
+          "label": "Night",
+          "theme": "Weyland Crossing Night",
+          "preview": "previews/weyland-crossing-2.webp",
+          "scene": "Field-of-Fireflies.avif",
+          "paper": "#141f3d",
+          "ink": "#eef3ff",
+          "paint": "#8fb4ff",
+          "lines": [
+            "3 AM on the island, my natural habitat >:3",
+            "my eyes say thank you ^u^"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aesthetica",
+      "name": "Aesthetica",
+      "version": "2.0.1",
+      "author": "fdigl",
+      "summary": "Clear glass and a flowing outline, in Full and Lite, with three colors.",
+      "needs": "0.7.0",
+      "description": "Full rebuilds the chat as one column of clear glass. The newest message shows the character's whole card art, melting into the text, with the flowing outline around it. Lite is the Aesthetica you know. Both come in Original, ~ Ratcherito Ver. ~ and Light, and both work in the Discord layout.",
+      "updated": "2026-12-27",
+      "tags": [
+        "glass",
+        "dark",
+        "light",
+        "full layout"
+      ],
+      "changes": [
+        {
+          "version": "2.0.1",
+          "notes": [
+            "Lite brings its own font files now, so nothing loads from the web"
+          ]
+        },
+        {
+          "version": "2.0.0",
+          "notes": [
+            "New Full layout with melting card art",
+            "Original, ~ Ratcherito Ver. ~ and Light are one color setting now",
+            "Its own colors in the Discord layout",
+            "Room for a second character"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "notes": [
+            "First version, in three colors"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "name": "Figtree",
+          "by": "The Figtree Project Authors",
+          "license": "SIL Open Font License 1.1"
+        }
+      ],
+      "code": true,
+      "size": 409200,
+      "sha256": "ab02463cd45a0c80b9f4f511e883736f01e01d409ed87d4b3fde2aae705778b9",
+      "url": "aesthetica.weytheme",
+      "versions": [
+        {
+          "label": "Full Original",
+          "set": "Full",
+          "color": "Original",
+          "theme": "Aesthetica Full",
+          "preview": "previews/aesthetica-1.webp",
+          "scene": "Mountain Lake.avif",
+          "paper": "#fff1e8",
+          "ink": "#47292d",
+          "paint": "#ff9d7a",
+          "lines": [
+            "ooh, a classic",
+            "golden hour, all day :D"
+          ]
+        },
+        {
+          "label": "Full Ratcherito",
+          "set": "Full",
+          "color": "~ Ratcherito Ver. ~",
+          "theme": "Aesthetica Full ~ Ratcherito Ver. ~",
+          "preview": "previews/aesthetica-2.webp",
+          "scene": "Lantern Festival.avif",
+          "paper": "#21182c",
+          "ink": "#fff0e0",
+          "paint": "#ffb35c",
+          "lines": [
+            "certified festival fit >:3"
+          ]
+        },
+        {
+          "label": "Full Light",
+          "set": "Full",
+          "color": "Light",
+          "theme": "Aesthetica Full Light",
+          "preview": "previews/aesthetica-3.webp",
+          "scene": "River Walk.avif",
+          "paper": "#eff7ec",
+          "ink": "#22402f",
+          "paint": "#8fd39f",
+          "lines": [
+            "fresh air theme. big fan ^u^"
+          ]
+        },
+        {
+          "label": "Lite Original",
+          "set": "Lite",
+          "color": "Original",
+          "theme": "Aesthetica",
+          "preview": "previews/aesthetica-4.webp",
+          "scene": "Mountain Lake.avif",
+          "paper": "#fff1e8",
+          "ink": "#47292d",
+          "paint": "#ff9d7a",
+          "lines": [
+            "ooh, a classic",
+            "golden hour, all day :D"
+          ]
+        },
+        {
+          "label": "Lite Ratcherito",
+          "set": "Lite",
+          "color": "~ Ratcherito Ver. ~",
+          "theme": "Aesthetica ~ Ratcherito Ver. ~",
+          "preview": "previews/aesthetica-5.webp",
+          "scene": "Lantern Festival.avif",
+          "paper": "#21182c",
+          "ink": "#fff0e0",
+          "paint": "#ffb35c",
+          "lines": [
+            "certified festival fit >:3"
+          ]
+        },
+        {
+          "label": "Lite Light",
+          "set": "Lite",
+          "color": "Light",
+          "theme": "Aesthetica Light",
+          "preview": "previews/aesthetica-6.webp",
+          "scene": "River Walk.avif",
+          "paper": "#eff7ec",
+          "ink": "#22402f",
+          "paint": "#8fd39f",
+          "lines": [
+            "fresh air theme. big fan ^u^"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chitter",
+      "name": "Chitter",
+      "version": "1.0.0",
+      "author": "fdigl",
+      "summary": "Your chat as a thread of posts, with likes, replies and a Scene tab.",
+      "needs": "0.10.0",
+      "description": "Chitter turns WT into a social feed. Messages are posts in a thread, WT's menus sit in a rail on the left, and the right side shows the scene and your other chats. Every reply keeps its scene header. Phones get a Thread tab and a Scene tab. It comes in Dark and Light, with five accent colors, and has one layout of its own.",
+      "updated": "2026-12-27",
+      "tags": [
+        "dark",
+        "light",
+        "social",
+        "full layout"
+      ],
+      "changes": [
+        {
+          "version": "1.0.0",
+          "notes": [
+            "First version, in Dark and Light"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "name": "Figtree",
+          "by": "The Figtree Project Authors",
+          "license": "SIL Open Font License 1.1"
+        }
+      ],
+      "code": true,
+      "size": 271140,
+      "sha256": "b5524851e3a8817af752c1c88af2f87addb33016312d34b3f3ff11ea041b2975",
+      "url": "chitter.weytheme",
+      "versions": [
+        {
+          "label": "Dark",
+          "layouts": [
+            "full"
+          ],
+          "theme": "Chitter",
+          "preview": "previews/chitter-1.webp",
+          "scene": "Night Garden.avif",
+          "paper": "#0e1419",
+          "ink": "#f7fafc",
+          "paint": "#38a7f5",
+          "lines": [
+            "posting through it, as usual",
+            "ratio'd by my own roommate xD"
+          ]
+        },
+        {
+          "label": "Light",
+          "layouts": [
+            "full"
+          ],
+          "theme": "Chitter Light",
+          "preview": "previews/chitter-2.webp",
+          "scene": "Quad.avif",
+          "paper": "#ffffff",
+          "ink": "#0f1419",
+          "paint": "#38a7f5",
+          "lines": [
+            "first post of the day :D"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discord-look",
+      "name": "Discord",
+      "version": "1.0.0",
+      "author": "fdigl",
+      "summary": "Discord's own colors, dark and light, in three layouts.",
+      "needs": "0.10.0",
+      "description": "Discord puts your characters on the left, chats as channels and members on the right. Full keeps the scene behind the chat and melts the character's card art into every message. Lite is WT's own layout in Discord's colors. Each one comes in Dark and Light. Other looks can still wear the Discord layout in their own colors.",
+      "updated": "2026-12-27",
+      "tags": [
+        "dark",
+        "light",
+        "full layout"
+      ],
+      "changes": [
+        {
+          "version": "1.0.0",
+          "notes": [
+            "First version, with Discord, Full and Lite in Dark and Light"
+          ]
+        }
+      ],
+      "code": true,
+      "size": 517080,
+      "sha256": "ff0aff84d8cf20ea24cf198e521d8c8d16af92d255adc78c9aaf720cd2cacb48",
+      "url": "discord-look.weytheme",
+      "versions": [
+        {
+          "label": "Discord Dark",
+          "set": "Discord",
+          "color": "Dark",
+          "layouts": [
+            "discord"
+          ],
+          "theme": "Discord",
+          "preview": "previews/discord-look-1.webp",
+          "scene": "Arcade.avif",
+          "paper": "#2b2d31",
+          "ink": "#f2f3f5",
+          "paint": "#98a1ff",
+          "lines": [
+            "you have 1 new message. it's me. hi :D"
+          ]
+        },
+        {
+          "label": "Discord Light",
+          "set": "Discord",
+          "color": "Light",
+          "layouts": [
+            "discord"
+          ],
+          "theme": "Discord Light",
+          "preview": "previews/discord-look-2.webp",
+          "scene": "Quad.avif",
+          "paper": "#f2f3f5",
+          "ink": "#313338",
+          "paint": "#98a1ff",
+          "lines": [
+            "light mode at 3 AM? you monster xD"
+          ]
+        },
+        {
+          "label": "Full Dark",
+          "set": "Full",
+          "color": "Dark",
+          "layouts": [
+            "full",
+            "streamlined"
+          ],
+          "theme": "Discord Full",
+          "preview": "previews/discord-look-3.webp",
+          "scene": "Arcade.avif",
+          "paper": "#2b2d31",
+          "ink": "#f2f3f5",
+          "paint": "#98a1ff",
+          "lines": [
+            "the server's nice, but look at that art"
+          ]
+        },
+        {
+          "label": "Full Light",
+          "set": "Full",
+          "color": "Light",
+          "layouts": [
+            "full",
+            "streamlined"
+          ],
+          "theme": "Discord Full Light",
+          "preview": "previews/discord-look-4.webp",
+          "scene": "Quad.avif",
+          "paper": "#f2f3f5",
+          "ink": "#313338",
+          "paint": "#98a1ff",
+          "lines": [
+            "who turned the lights on >:3"
+          ]
+        },
+        {
+          "label": "Lite Dark",
+          "set": "Lite",
+          "color": "Dark",
+          "layouts": [
+            "full",
+            "streamlined"
+          ],
+          "theme": "Discord Lite",
+          "preview": "previews/discord-look-5.webp",
+          "scene": "Arcade.avif",
+          "paper": "#2b2d31",
+          "ink": "#f2f3f5",
+          "paint": "#98a1ff",
+          "lines": [
+            "same WT, new nitro. no charge ^u^"
+          ]
+        },
+        {
+          "label": "Lite Light",
+          "set": "Lite",
+          "color": "Light",
+          "layouts": [
+            "full",
+            "streamlined"
+          ],
+          "theme": "Discord Lite Light",
+          "preview": "previews/discord-look-6.webp",
+          "scene": "Quad.avif",
+          "paper": "#f2f3f5",
+          "ink": "#313338",
+          "paint": "#98a1ff",
+          "lines": [
+            "bright and early, huh :D"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farmdew",
+      "name": "Farmdew",
+      "version": "1.0.1",
+      "author": "fdigl",
+      "summary": "Timber frames, parchment and a toolbar, with trims that follow the seasons.",
+      "needs": "0.7.0",
+      "description": "Full gives WT a farm-sim layout: wooden message boxes, a toolbar under the chat, a day plaque with the scene's date and time, the messages you have left, and a bar for how full the chat's memory is. The trims change with the season in your chat. Lite keeps WT's own layout. Both come in day and Night.",
+      "updated": "2026-12-27",
+      "tags": [
+        "cozy",
+        "pixel",
+        "full layout"
+      ],
+      "changes": [
+        {
+          "version": "1.0.1",
+          "notes": [
+            "The counter shows the messages you have left. It showed the ones you had used."
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "notes": [
+            "First version, with Full and Lite, day and Night"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "name": "WT Pixels, from NF Pixels and Fusion Pixel",
+          "by": "Steve Gigou and TakWolf",
+          "license": "SIL Open Font License 1.1"
+        },
+        {
+          "name": "Pixelify Sans",
+          "by": "The Pixelify Sans Project Authors",
+          "license": "SIL Open Font License 1.1"
+        }
+      ],
+      "code": true,
+      "size": 661198,
+      "sha256": "34015066cb685e65bf80d20742b6a42e9c20d781971d031fa5c2375b1f6b26d6",
+      "url": "farmdew.weytheme",
+      "versions": [
+        {
+          "label": "Full Day",
+          "set": "Full",
+          "color": "Day",
+          "theme": "Farmdew Full",
+          "preview": "previews/farmdew-1.webp",
+          "scene": "farm.avif",
+          "paper": "#fff0cf",
+          "ink": "#46200f",
+          "paint": "#ea9c48",
+          "lines": [
+            "okay who gave this much hay to a DJ xD",
+            "water your crops, answer your messages :D"
+          ]
+        },
+        {
+          "label": "Full Night",
+          "set": "Full",
+          "color": "Night",
+          "theme": "Farmdew Full Night",
+          "preview": "previews/farmdew-2.webp",
+          "scene": "Field-of-Fireflies.avif",
+          "paper": "#1c1730",
+          "ink": "#f6e6cc",
+          "paint": "#f0a038",
+          "lines": [
+            "it's late. go to bed before 2 AM or else >:3"
+          ]
+        },
+        {
+          "label": "Lite Day",
+          "set": "Lite",
+          "color": "Day",
+          "theme": "Farmdew",
+          "preview": "previews/farmdew-3.webp",
+          "scene": "farm.avif",
+          "paper": "#fff0cf",
+          "ink": "#46200f",
+          "paint": "#ea9c48",
+          "lines": [
+            "cozy, but your menus stay put ^u^"
+          ]
+        },
+        {
+          "label": "Lite Night",
+          "set": "Lite",
+          "color": "Night",
+          "theme": "Farmdew Night",
+          "preview": "previews/farmdew-4.webp",
+          "scene": "Field-of-Fireflies.avif",
+          "paper": "#1c1730",
+          "ink": "#f6e6cc",
+          "paint": "#f0a038",
+          "lines": [
+            "fireflies and pixel letters, my beloved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jrpg",
+      "name": "JRPG",
+      "version": "1.0.0",
+      "author": "fdigl",
+      "summary": "Eleven looks from the golden age of role-playing games, with menus and meters to match.",
+      "needs": "0.9.0",
+      "description": "Every look has its own message windows, scene headers and extras: hearts for the messages you have left, a ring menu, a corkboard of your latest characters and more. Pick between WT's top bar, a game menu at the side or one behind a button. Options has colored RP text, an easy-to-read font and pixel pictures. All looks work in the Discord layout.",
+      "updated": "2026-12-27",
+      "tags": [
+        "pixel",
+        "retro",
+        "full layout"
+      ],
+      "changes": [
+        {
+          "version": "1.0.0",
+          "notes": [
+            "First version, with eleven looks and three menu styles"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "name": "WT Pixels, from NF Pixels and Fusion Pixel",
+          "by": "Steve Gigou and TakWolf",
+          "license": "SIL Open Font License 1.1"
+        },
+        {
+          "name": "Atkinson Hyperlegible Next",
+          "by": "Braille Institute of America",
+          "license": "SIL Open Font License 1.1"
+        }
+      ],
+      "code": true,
+      "size": 1582515,
+      "sha256": "5a306a82d09cf0c162a88b996ba03f8662e3e2d8c3aff1c21a20ea8d73b1e31b",
+      "url": "jrpg.weytheme",
+      "versions": [
+        {
+          "label": "Fantasy",
+          "theme": "JRPG Fantasy",
+          "preview": "previews/jrpg-1.webp",
+          "scene": "Lantern Festival.avif",
+          "paper": "#17206c",
+          "ink": "#ffffff",
+          "paint": "#f4f4ff",
+          "lines": [
+            "menus this blue should come with a harp intro :D"
+          ]
+        },
+        {
+          "label": "Past",
+          "theme": "JRPG Past",
+          "preview": "previews/jrpg-2.webp",
+          "scene": "Forest Clearing.avif",
+          "paper": "#0a0a24",
+          "ink": "#ffffff",
+          "paint": "#f8b810",
+          "lines": [
+            "pots are not free real estate. okay, they are >:3"
+          ]
+        },
+        {
+          "label": "Pocket",
+          "theme": "JRPG Pocket",
+          "preview": "previews/jrpg-3.webp",
+          "scene": "Small Japanese Town.avif",
+          "paper": "#f8f8f8",
+          "ink": "#383840",
+          "paint": "#8890a8",
+          "lines": [
+            "four shades of gray and somehow still colorful xD"
+          ]
+        },
+        {
+          "label": "Trigger",
+          "theme": "JRPG Trigger",
+          "preview": "previews/jrpg-4.webp",
+          "scene": "Small European Town.avif",
+          "paper": "#4a4a54",
+          "ink": "#ffffff",
+          "paint": "#d0d0d8",
+          "lines": [
+            "if a frog offers you a sword, you say yes ^u^"
+          ]
+        },
+        {
+          "label": "Dragon",
+          "theme": "JRPG Dragon",
+          "preview": "previews/jrpg-5.webp",
+          "scene": "Forest Road.avif",
+          "paper": "#000000",
+          "ink": "#ffffff",
+          "paint": "#c8c8c8",
+          "lines": [
+            "a slime draws near! Command? xD"
+          ]
+        },
+        {
+          "label": "Mother",
+          "theme": "JRPG Mother",
+          "preview": "previews/jrpg-6.webp",
+          "scene": "Amusement Park Night.avif",
+          "paper": "#1c1430",
+          "ink": "#ffffff",
+          "paint": "#a8f0c8",
+          "lines": [
+            "call your mom. and save your game, in that order :D"
+          ]
+        },
+        {
+          "label": "Tactics",
+          "theme": "JRPG Tactics",
+          "preview": "previews/jrpg-7.webp",
+          "scene": "Rustwood Cafe 2.avif",
+          "paper": "#dccca2",
+          "ink": "#3a2818",
+          "paint": "#b08c50",
+          "lines": [
+            "height advantage. facing. zodiac signs. i am so ready >:3"
+          ]
+        },
+        {
+          "label": "Emblem",
+          "theme": "JRPG Emblem",
+          "preview": "previews/jrpg-8.webp",
+          "scene": "Forest Clearing.avif",
+          "paper": "#122a36",
+          "ink": "#ffffff",
+          "paint": "#b8ccd4",
+          "lines": [
+            "nobody gets left behind on this map. nobody!"
+          ]
+        },
+        {
+          "label": "NetBattle",
+          "theme": "JRPG NetBattle",
+          "preview": "previews/jrpg-9.webp",
+          "scene": "Arcade.avif",
+          "paper": "#f0f8f4",
+          "ink": "#38343c",
+          "paint": "#98d0f0",
+          "lines": [
+            "jack in! ...wait, which cable was it Dx"
+          ]
+        },
+        {
+          "label": "Mana",
+          "theme": "JRPG Mana",
+          "preview": "previews/jrpg-10.webp",
+          "scene": "Mountain Lake.avif",
+          "paper": "#3a2410",
+          "ink": "#ffffff",
+          "paint": "#fff0dc",
+          "lines": [
+            "hold the menu button and the whole world goes round :D"
+          ]
+        },
+        {
+          "label": "Superstar",
+          "theme": "JRPG Superstar",
+          "preview": "previews/jrpg-11.webp",
+          "scene": "Quad.avif",
+          "paper": "#1414b8",
+          "ink": "#ffffff",
+          "paint": "#ffffff",
+          "lines": [
+            "eat first, ask questions later ^u^"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -598,18 +598,24 @@
     {
       "id": "fourteen-online",
       "name": "Fourteen Online",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "fdigl",
       "summary": "Your chat as an online RPG, with a party list, a hotbar and a model set.",
       "needs": "0.10.0",
       "description": "Fourteen Online puts a full online RPG HUD around the scene. The newest message plays in a talk window, a page at a time, while the chat log keeps everything in the corner. The hotbar holds WT's message tools and your Quick Replies, the gauge up top counts your HelixMind messages, and the model set swaps models in two clicks. Phones get a log and a scene view. It has one layout of its own.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "dark",
         "game",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.1",
+          "notes": [
+            "The welcome screen works again after you leave a chat in the Scene view on a phone"
+          ]
+        },
         {
           "version": "1.0.0",
           "notes": [
@@ -636,8 +642,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 791265,
-      "sha256": "33c67145e15acc2c0c9536ce951b9db29a71be0b87ddf56435d696765c3e8b65",
+      "size": 791437,
+      "sha256": "f19a7edef80bcc7d8cbe1e3649e9a753637341aadae6a4bf670c4a8355271da0",
       "url": "fourteen-online.weytheme",
       "versions": [
         {

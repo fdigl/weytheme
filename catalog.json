@@ -4,18 +4,24 @@
     {
       "id": "weyland",
       "name": "Weyland",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "author": "fdigl",
       "summary": "Weyland, grown up: smoked glass, and card art that melts into every message.",
       "needs": "0.6.0",
       "description": "Full rebuilds the chat as one glass column. The newest message shows the character's whole card art, melting into the text, and older ones keep a smaller picture. Phones get a full-screen chat and a scene view. Lite is the look WT has always had.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "dark",
         "red",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.1.3",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "1.1.2",
           "notes": [
@@ -51,14 +57,15 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 203312,
-      "sha256": "f0a9aa0f63820a70553d4390644a7e8aa56aa512253829ec7666efeba027727d",
+      "size": 358206,
+      "sha256": "226f07250e013cf262f773ea39205723107121c5ceb1ad990bfd6a1205c6e070",
       "url": "weyland.weytheme",
       "versions": [
         {
           "label": "Full",
           "theme": "Weyland Full",
           "preview": "previews/weyland-1.webp",
+          "wide": "previews/weyland-1-wide.webp",
           "scene": "campus grounds.avif",
           "paper": "#151011",
           "ink": "#f7f1ef",
@@ -72,6 +79,7 @@
           "label": "Lite",
           "theme": "Weyland",
           "preview": "previews/weyland-2.webp",
+          "wide": "previews/weyland-2-wide.webp",
           "scene": "campus grounds.avif",
           "paper": "#2a1315",
           "ink": "#fdeedd",
@@ -85,14 +93,22 @@
     {
       "id": "weyland-crossing",
       "name": "Weyland Crossing",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "fdigl",
       "summary": "A cozy island look for day and night, with an island clock and name tags.",
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "tags": [
         "cozy",
         "light",
         "night"
+      ],
+      "changes": [
+        {
+          "version": "1.0.1",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        }
       ],
       "credits": [
         {
@@ -103,14 +119,15 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 241523,
-      "sha256": "d2faf8d649df548b73414dd4f2010072b125a3172ed2772a9aefab7aa69eca2e",
+      "size": 381772,
+      "sha256": "3d1065b2797131e9c87500aad158543ea79701e71dc23e83f78dd679cc8b716e",
       "url": "weyland-crossing.weytheme",
       "versions": [
         {
           "label": "Day",
           "theme": "Weyland Crossing",
           "preview": "previews/weyland-crossing-1.webp",
+          "wide": "previews/weyland-crossing-1-wide.webp",
           "scene": "Small European Town.avif",
           "paper": "#f1f8f4",
           "ink": "#20403a",
@@ -124,6 +141,7 @@
           "label": "Night",
           "theme": "Weyland Crossing Night",
           "preview": "previews/weyland-crossing-2.webp",
+          "wide": "previews/weyland-crossing-2-wide.webp",
           "scene": "Field-of-Fireflies.avif",
           "paper": "#141f3d",
           "ink": "#eef3ff",
@@ -138,12 +156,12 @@
     {
       "id": "aesthetica",
       "name": "Aesthetica",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "author": "fdigl",
       "summary": "Clear glass and a flowing outline, in Full and Lite, with three colors.",
       "needs": "0.7.0",
       "description": "Full rebuilds the chat as one column of clear glass. The newest message shows the character's whole card art, melting into the text, with the flowing outline around it. Lite is the Aesthetica you know. Both come in Original, ~ Ratcherito Ver. ~ and Light, and both work in the Discord layout.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "glass",
         "dark",
@@ -151,6 +169,12 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "2.0.2",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "2.0.1",
           "notes": [
@@ -182,8 +206,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 409200,
-      "sha256": "ab02463cd45a0c80b9f4f511e883736f01e01d409ed87d4b3fde2aae705778b9",
+      "size": 816933,
+      "sha256": "b5fe5f2d34fcfefffc22a55b9170737023942bce60962d6b9b8a14bf69762caf",
       "url": "aesthetica.weytheme",
       "versions": [
         {
@@ -192,6 +216,7 @@
           "color": "Original",
           "theme": "Aesthetica Full",
           "preview": "previews/aesthetica-1.webp",
+          "wide": "previews/aesthetica-1-wide.webp",
           "scene": "Mountain Lake.avif",
           "paper": "#fff1e8",
           "ink": "#47292d",
@@ -207,6 +232,7 @@
           "color": "~ Ratcherito Ver. ~",
           "theme": "Aesthetica Full ~ Ratcherito Ver. ~",
           "preview": "previews/aesthetica-2.webp",
+          "wide": "previews/aesthetica-2-wide.webp",
           "scene": "Lantern Festival.avif",
           "paper": "#21182c",
           "ink": "#fff0e0",
@@ -221,6 +247,7 @@
           "color": "Light",
           "theme": "Aesthetica Full Light",
           "preview": "previews/aesthetica-3.webp",
+          "wide": "previews/aesthetica-3-wide.webp",
           "scene": "River Walk.avif",
           "paper": "#eff7ec",
           "ink": "#22402f",
@@ -235,6 +262,7 @@
           "color": "Original",
           "theme": "Aesthetica",
           "preview": "previews/aesthetica-4.webp",
+          "wide": "previews/aesthetica-4-wide.webp",
           "scene": "Mountain Lake.avif",
           "paper": "#fff1e8",
           "ink": "#47292d",
@@ -250,6 +278,7 @@
           "color": "~ Ratcherito Ver. ~",
           "theme": "Aesthetica ~ Ratcherito Ver. ~",
           "preview": "previews/aesthetica-5.webp",
+          "wide": "previews/aesthetica-5-wide.webp",
           "scene": "Lantern Festival.avif",
           "paper": "#21182c",
           "ink": "#fff0e0",
@@ -264,6 +293,7 @@
           "color": "Light",
           "theme": "Aesthetica Light",
           "preview": "previews/aesthetica-6.webp",
+          "wide": "previews/aesthetica-6-wide.webp",
           "scene": "River Walk.avif",
           "paper": "#eff7ec",
           "ink": "#22402f",
@@ -277,12 +307,12 @@
     {
       "id": "chitter",
       "name": "Chitter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "fdigl",
       "summary": "Your chat as a thread of posts, with likes, replies and a Scene tab.",
       "needs": "0.10.0",
       "description": "Chitter turns WT into a social feed. Messages are posts in a thread, WT's menus sit in a rail on the left, and the right side shows the scene and your other chats. Every reply keeps its scene header. Phones get a Thread tab and a Scene tab. It comes in Dark and Light, with five accent colors, and has one layout of its own.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "dark",
         "light",
@@ -290,6 +320,12 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.1",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "1.0.0",
           "notes": [
@@ -306,8 +342,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 271140,
-      "sha256": "b5524851e3a8817af752c1c88af2f87addb33016312d34b3f3ff11ea041b2975",
+      "size": 320457,
+      "sha256": "09498f9728bc58dc8a6e39e399f6f0c2c2ef42441252d37ad68e1d6fb15f65d1",
       "url": "chitter.weytheme",
       "versions": [
         {
@@ -317,6 +353,7 @@
           ],
           "theme": "Chitter",
           "preview": "previews/chitter-1.webp",
+          "wide": "previews/chitter-1-wide.webp",
           "scene": "Night Garden.avif",
           "paper": "#0e1419",
           "ink": "#f7fafc",
@@ -333,6 +370,7 @@
           ],
           "theme": "Chitter Light",
           "preview": "previews/chitter-2.webp",
+          "wide": "previews/chitter-2-wide.webp",
           "scene": "Quad.avif",
           "paper": "#ffffff",
           "ink": "#0f1419",
@@ -346,18 +384,24 @@
     {
       "id": "discord-look",
       "name": "Discord",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "fdigl",
       "summary": "Discord's own colors, dark and light, in three layouts.",
       "needs": "0.10.0",
       "description": "Discord puts your characters on the left, chats as channels and members on the right. Full keeps the scene behind the chat and melts the character's card art into every message. Lite is WT's own layout in Discord's colors. Each one comes in Dark and Light. Other looks can still wear the Discord layout in their own colors.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "dark",
         "light",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.1",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "1.0.0",
           "notes": [
@@ -367,8 +411,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 517080,
-      "sha256": "ff0aff84d8cf20ea24cf198e521d8c8d16af92d255adc78c9aaf720cd2cacb48",
+      "size": 728133,
+      "sha256": "b0b508864db346292924b151959cb5a8453d5fbf750344b4d47945a55cc3b531",
       "url": "discord-look.weytheme",
       "versions": [
         {
@@ -380,6 +424,7 @@
           ],
           "theme": "Discord",
           "preview": "previews/discord-look-1.webp",
+          "wide": "previews/discord-look-1-wide.webp",
           "scene": "Arcade.avif",
           "paper": "#2b2d31",
           "ink": "#f2f3f5",
@@ -397,6 +442,7 @@
           ],
           "theme": "Discord Light",
           "preview": "previews/discord-look-2.webp",
+          "wide": "previews/discord-look-2-wide.webp",
           "scene": "Quad.avif",
           "paper": "#f2f3f5",
           "ink": "#313338",
@@ -415,6 +461,7 @@
           ],
           "theme": "Discord Full",
           "preview": "previews/discord-look-3.webp",
+          "wide": "previews/discord-look-3-wide.webp",
           "scene": "Arcade.avif",
           "paper": "#2b2d31",
           "ink": "#f2f3f5",
@@ -433,6 +480,7 @@
           ],
           "theme": "Discord Full Light",
           "preview": "previews/discord-look-4.webp",
+          "wide": "previews/discord-look-4-wide.webp",
           "scene": "Quad.avif",
           "paper": "#f2f3f5",
           "ink": "#313338",
@@ -451,6 +499,7 @@
           ],
           "theme": "Discord Lite",
           "preview": "previews/discord-look-5.webp",
+          "wide": "previews/discord-look-5-wide.webp",
           "scene": "Arcade.avif",
           "paper": "#2b2d31",
           "ink": "#f2f3f5",
@@ -469,6 +518,7 @@
           ],
           "theme": "Discord Lite Light",
           "preview": "previews/discord-look-6.webp",
+          "wide": "previews/discord-look-6-wide.webp",
           "scene": "Quad.avif",
           "paper": "#f2f3f5",
           "ink": "#313338",
@@ -482,7 +532,7 @@
     {
       "id": "farmdew",
       "name": "Farmdew",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "fdigl",
       "summary": "Timber frames, parchment and a toolbar, with trims that follow the seasons.",
       "needs": "0.7.0",
@@ -494,6 +544,12 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.3",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "1.0.2",
           "notes": [
@@ -532,8 +588,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 712898,
-      "sha256": "925b31b218eb4d47f82aec13c2c7ad0dec919bd6dee3ef91a678dd6f97174c15",
+      "size": 882665,
+      "sha256": "b135ebb38d044431213f0bc7630d4337eaf06f44a5f4b8474911c582f3cadeec",
       "url": "farmdew.weytheme",
       "versions": [
         {
@@ -542,6 +598,7 @@
           "color": "Day",
           "theme": "Farmdew Full",
           "preview": "previews/farmdew-1.webp",
+          "wide": "previews/farmdew-1-wide.webp",
           "scene": "farm.avif",
           "paper": "#fff0cf",
           "ink": "#46200f",
@@ -557,6 +614,7 @@
           "color": "Night",
           "theme": "Farmdew Full Night",
           "preview": "previews/farmdew-2.webp",
+          "wide": "previews/farmdew-2-wide.webp",
           "scene": "Field-of-Fireflies.avif",
           "paper": "#1c1730",
           "ink": "#f6e6cc",
@@ -571,6 +629,7 @@
           "color": "Day",
           "theme": "Farmdew",
           "preview": "previews/farmdew-3.webp",
+          "wide": "previews/farmdew-3-wide.webp",
           "scene": "farm.avif",
           "paper": "#fff0cf",
           "ink": "#46200f",
@@ -585,6 +644,7 @@
           "color": "Night",
           "theme": "Farmdew Night",
           "preview": "previews/farmdew-4.webp",
+          "wide": "previews/farmdew-4-wide.webp",
           "scene": "Field-of-Fireflies.avif",
           "paper": "#1c1730",
           "ink": "#f6e6cc",
@@ -598,7 +658,7 @@
     {
       "id": "fourteen-online",
       "name": "Fourteen Online",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "fdigl",
       "summary": "Your chat as an online RPG, with a party list, a hotbar and a model set.",
       "needs": "0.10.0",
@@ -610,6 +670,12 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.2",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "1.0.1",
           "notes": [
@@ -642,8 +708,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 791437,
-      "sha256": "f19a7edef80bcc7d8cbe1e3649e9a753637341aadae6a4bf670c4a8355271da0",
+      "size": 877887,
+      "sha256": "f9252f48908300333c51b454bc4c498a60c281e76360030976bdf2831b25097b",
       "url": "fourteen-online.weytheme",
       "versions": [
         {
@@ -653,6 +719,7 @@
           ],
           "theme": "Fourteen Online",
           "preview": "previews/fourteen-online-1.webp",
+          "wide": "previews/fourteen-online-1-wide.webp",
           "scene": "Quad.avif",
           "paper": "#1c1a18",
           "ink": "#f6e3ac",
@@ -667,18 +734,24 @@
     {
       "id": "jrpg",
       "name": "JRPG",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "fdigl",
       "summary": "Eleven looks from the golden age of role-playing games, with menus and meters to match.",
       "needs": "0.9.0",
       "description": "Every look has its own message windows, scene headers and extras: hearts for the messages you have left, a ring menu, a corkboard of your latest characters and more. Pick between WT's top bar, a game menu at the side or one behind a button. Options has colored RP text, an easy-to-read font and pixel pictures. All looks work in the Discord layout.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "pixel",
         "retro",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.1",
+          "notes": [
+            "New preview pictures, for desktop and phone"
+          ]
+        },
         {
           "version": "1.0.0",
           "notes": [
@@ -700,14 +773,15 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 1582515,
-      "sha256": "5a306a82d09cf0c162a88b996ba03f8662e3e2d8c3aff1c21a20ea8d73b1e31b",
+      "size": 2085016,
+      "sha256": "85c76b202e6cf8e1bb07ac101860f7d7988f450ec005652f057b4287c72b27b4",
       "url": "jrpg.weytheme",
       "versions": [
         {
           "label": "Fantasy",
           "theme": "JRPG Fantasy",
           "preview": "previews/jrpg-1.webp",
+          "wide": "previews/jrpg-1-wide.webp",
           "scene": "Lantern Festival.avif",
           "paper": "#17206c",
           "ink": "#ffffff",
@@ -720,6 +794,7 @@
           "label": "Past",
           "theme": "JRPG Past",
           "preview": "previews/jrpg-2.webp",
+          "wide": "previews/jrpg-2-wide.webp",
           "scene": "Forest Clearing.avif",
           "paper": "#0a0a24",
           "ink": "#ffffff",
@@ -732,6 +807,7 @@
           "label": "Pocket",
           "theme": "JRPG Pocket",
           "preview": "previews/jrpg-3.webp",
+          "wide": "previews/jrpg-3-wide.webp",
           "scene": "Small Japanese Town.avif",
           "paper": "#f8f8f8",
           "ink": "#383840",
@@ -744,6 +820,7 @@
           "label": "Trigger",
           "theme": "JRPG Trigger",
           "preview": "previews/jrpg-4.webp",
+          "wide": "previews/jrpg-4-wide.webp",
           "scene": "Small European Town.avif",
           "paper": "#4a4a54",
           "ink": "#ffffff",
@@ -756,6 +833,7 @@
           "label": "Dragon",
           "theme": "JRPG Dragon",
           "preview": "previews/jrpg-5.webp",
+          "wide": "previews/jrpg-5-wide.webp",
           "scene": "Forest Road.avif",
           "paper": "#000000",
           "ink": "#ffffff",
@@ -768,6 +846,7 @@
           "label": "Mother",
           "theme": "JRPG Mother",
           "preview": "previews/jrpg-6.webp",
+          "wide": "previews/jrpg-6-wide.webp",
           "scene": "Amusement Park Night.avif",
           "paper": "#1c1430",
           "ink": "#ffffff",
@@ -780,6 +859,7 @@
           "label": "Tactics",
           "theme": "JRPG Tactics",
           "preview": "previews/jrpg-7.webp",
+          "wide": "previews/jrpg-7-wide.webp",
           "scene": "Rustwood Cafe 2.avif",
           "paper": "#dccca2",
           "ink": "#3a2818",
@@ -792,6 +872,7 @@
           "label": "Emblem",
           "theme": "JRPG Emblem",
           "preview": "previews/jrpg-8.webp",
+          "wide": "previews/jrpg-8-wide.webp",
           "scene": "Forest Clearing.avif",
           "paper": "#122a36",
           "ink": "#ffffff",
@@ -804,6 +885,7 @@
           "label": "NetBattle",
           "theme": "JRPG NetBattle",
           "preview": "previews/jrpg-9.webp",
+          "wide": "previews/jrpg-9-wide.webp",
           "scene": "Arcade.avif",
           "paper": "#f0f8f4",
           "ink": "#38343c",
@@ -816,6 +898,7 @@
           "label": "Mana",
           "theme": "JRPG Mana",
           "preview": "previews/jrpg-10.webp",
+          "wide": "previews/jrpg-10-wide.webp",
           "scene": "Mountain Lake.avif",
           "paper": "#3a2410",
           "ink": "#ffffff",
@@ -828,6 +911,7 @@
           "label": "Superstar",
           "theme": "JRPG Superstar",
           "preview": "previews/jrpg-11.webp",
+          "wide": "previews/jrpg-11-wide.webp",
           "scene": "Quad.avif",
           "paper": "#1414b8",
           "ink": "#ffffff",

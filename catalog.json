@@ -482,18 +482,24 @@
     {
       "id": "farmdew",
       "name": "Farmdew",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "fdigl",
       "summary": "Timber frames, parchment and a toolbar, with trims that follow the seasons.",
       "needs": "0.7.0",
-      "description": "Full gives WT a farm-sim layout: wooden message boxes, a toolbar under the chat, a day plaque with the scene's date and time, the messages you have left, and a bar for how full the chat's memory is. The trims change with the season in your chat. Lite keeps WT's own layout. Both come in day and Night.",
-      "updated": "2026-12-27",
+      "description": "Full gives WT a farm-sim layout: wooden message boxes, a toolbar under the chat, a day plaque with the scene's date and time, the messages you have left, and a bar for how full the chat's memory is. The trims change with the season in your chat. Lite keeps WT's own layout. Both come in day and Night. Options has an easy-to-read font if the pixel letters are too much.",
+      "updated": "2026-12-28",
       "tags": [
         "cozy",
         "pixel",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.2",
+          "notes": [
+            "The easy-to-read font is now Atkinson Hyperlegible, the same one JRPG uses"
+          ]
+        },
         {
           "version": "1.0.1",
           "notes": [
@@ -517,12 +523,17 @@
           "name": "Pixelify Sans",
           "by": "The Pixelify Sans Project Authors",
           "license": "SIL Open Font License 1.1"
+        },
+        {
+          "name": "Atkinson Hyperlegible Next",
+          "by": "Braille Institute of America",
+          "license": "SIL Open Font License 1.1"
         }
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 661198,
-      "sha256": "34015066cb685e65bf80d20742b6a42e9c20d781971d031fa5c2375b1f6b26d6",
+      "size": 712898,
+      "sha256": "925b31b218eb4d47f82aec13c2c7ad0dec919bd6dee3ef91a678dd6f97174c15",
       "url": "farmdew.weytheme",
       "versions": [
         {

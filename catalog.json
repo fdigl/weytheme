@@ -156,12 +156,12 @@
     {
       "id": "aesthetica",
       "name": "Aesthetica",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "author": "fdigl",
       "summary": "Clear glass and a flowing outline, in Full and Lite, with three colors.",
       "needs": "0.7.0",
       "description": "Full rebuilds the chat as one column of clear glass. The newest message shows the character's whole card art, melting into the text, with the flowing outline around it. Lite is the Aesthetica you know. Both come in Original, ~ Ratcherito Ver. ~ and Light, and both work in the Discord layout.",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "tags": [
         "glass",
         "dark",
@@ -169,6 +169,12 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "2.0.3",
+          "notes": [
+            "Muse's progress bar keeps its reds and its moon in Light"
+          ]
+        },
         {
           "version": "2.0.2",
           "notes": [
@@ -206,8 +212,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 816933,
-      "sha256": "b5fe5f2d34fcfefffc22a55b9170737023942bce60962d6b9b8a14bf69762caf",
+      "size": 817146,
+      "sha256": "5cbb1da50c5174357ecce3502540dddac4ce93ee96de9fe4d4328d7cb3dad1eb",
       "url": "aesthetica.weytheme",
       "versions": [
         {
@@ -532,18 +538,24 @@
     {
       "id": "farmdew",
       "name": "Farmdew",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "fdigl",
       "summary": "Timber frames, parchment and a toolbar, with trims that follow the seasons.",
       "needs": "0.7.0",
       "description": "Full gives WT a farm-sim layout: wooden message boxes, a toolbar under the chat, a day plaque with the scene's date and time, the messages you have left, and a bar for how full the chat's memory is. The trims change with the season in your chat. Lite keeps WT's own layout. Both come in day and Night. Options has an easy-to-read font if the pixel letters are too much.",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "tags": [
         "cozy",
         "pixel",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.4",
+          "notes": [
+            "The place, date and time take up less room on phones"
+          ]
+        },
         {
           "version": "1.0.3",
           "notes": [
@@ -588,8 +600,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 882665,
-      "sha256": "b135ebb38d044431213f0bc7630d4337eaf06f44a5f4b8474911c582f3cadeec",
+      "size": 882901,
+      "sha256": "6116715e3933c7bd958d427eb9bc1d09fcccf76f52bc4e8c147d3f21eea31beb",
       "url": "farmdew.weytheme",
       "versions": [
         {
@@ -658,18 +670,24 @@
     {
       "id": "fourteen-online",
       "name": "Fourteen Online",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "fdigl",
       "summary": "Your chat as an online RPG, with a party list, a hotbar and a model set.",
       "needs": "0.10.0",
       "description": "Fourteen Online puts a full online RPG HUD around the scene. The newest message plays in a talk window, a page at a time, while the chat log keeps everything in the corner. The hotbar holds WT's message tools and your Quick Replies, the gauge up top counts your HelixMind messages, and the model set swaps models in two clicks. Phones get a log and a scene view. It has one layout of its own.",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "tags": [
         "dark",
         "game",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.3",
+          "notes": [
+            "The talk window leaves out Muse's strip, like the scene header"
+          ]
+        },
         {
           "version": "1.0.2",
           "notes": [
@@ -708,8 +726,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 877887,
-      "sha256": "f9252f48908300333c51b454bc4c498a60c281e76360030976bdf2831b25097b",
+      "size": 877927,
+      "sha256": "5e5a94d94a67eb698f995c2fbe9efbe44e5b9842893a204796696e79ec2c3104",
       "url": "fourteen-online.weytheme",
       "versions": [
         {
@@ -734,18 +752,25 @@
     {
       "id": "jrpg",
       "name": "JRPG",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "fdigl",
       "summary": "Eleven looks from the golden age of role-playing games, with menus and meters to match.",
       "needs": "0.9.0",
       "description": "Every look has its own message windows, scene headers and extras: hearts for the messages you have left, a ring menu, a corkboard of your latest characters and more. Pick between WT's top bar, a game menu at the side or one behind a button. Options has colored RP text, an easy-to-read font and pixel pictures. All looks work in the Discord layout.",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "tags": [
         "pixel",
         "retro",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.2",
+          "notes": [
+            "All of the top bar fits on small phones",
+            "Muse's strip is easier to read on the darker looks"
+          ]
+        },
         {
           "version": "1.0.1",
           "notes": [
@@ -773,8 +798,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 2085016,
-      "sha256": "85c76b202e6cf8e1bb07ac101860f7d7988f450ec005652f057b4287c72b27b4",
+      "size": 2087108,
+      "sha256": "dbef65550577bc947e6fb02787f4b3486bf5192282ffa57abf7ff8fdd171d2b5",
       "url": "jrpg.weytheme",
       "versions": [
         {

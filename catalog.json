@@ -4,7 +4,7 @@
     {
       "id": "weyland",
       "name": "Weyland",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "author": "fdigl",
       "summary": "Weyland, grown up: smoked glass, and card art that melts into every message.",
       "needs": "0.6.0",
@@ -16,6 +16,14 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.1.5",
+          "notes": [
+            "In Weyland Full, WT's Hide Chat Avatars hides every picture now, without leaving a gap",
+            "In Weyland Full, the message number, timer and token count show on every message",
+            "In Weyland Full, the swipe arrows stay lined up in every chat style"
+          ]
+        },
         {
           "version": "1.1.4",
           "notes": [
@@ -64,8 +72,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 358518,
-      "sha256": "4bee0da05f26fa44611e471762f51b8ee2b8c6effd512fab22a0d10a38667efd",
+      "size": 359361,
+      "sha256": "c8c8d76da66766a8bf25f416da066ed859af80af4747863ec29dd65c49b8f0cd",
       "url": "weyland.weytheme",
       "versions": [
         {
@@ -100,7 +108,7 @@
     {
       "id": "weyland-crossing",
       "name": "Weyland Crossing",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "fdigl",
       "summary": "A cozy island look for day and night, with an island clock and name tags.",
       "updated": "2026-12-30",
@@ -110,6 +118,13 @@
         "night"
       ],
       "changes": [
+        {
+          "version": "1.0.3",
+          "notes": [
+            "Hide Chat Avatars works in the Discord layout too",
+            "The swipe arrows no longer sit on top of the text"
+          ]
+        },
         {
           "version": "1.0.2",
           "notes": [
@@ -132,8 +147,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 381829,
-      "sha256": "dd85924fb62a7afe056230cb77f81155be02934a952e79d545504bd87493ab10",
+      "size": 382366,
+      "sha256": "0a663b6e9a1dd6539a9a79f49870e01d727967095b9f5169991426cb0b91de68",
       "url": "weyland-crossing.weytheme",
       "versions": [
         {
@@ -169,7 +184,7 @@
     {
       "id": "aesthetica",
       "name": "Aesthetica",
-      "version": "2.0.5",
+      "version": "2.0.6",
       "author": "fdigl",
       "summary": "Clear glass and a flowing outline, in Full and Lite, with three colors.",
       "needs": "0.7.0",
@@ -182,6 +197,14 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "2.0.6",
+          "notes": [
+            "WT's Hide Chat Avatars hides every picture now, without leaving a gap",
+            "The message number, timer and token count show on every message",
+            "The swipe arrows stay lined up in every chat style"
+          ]
+        },
         {
           "version": "2.0.5",
           "notes": [
@@ -232,8 +255,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 818087,
-      "sha256": "ce8a1c491d6e4c0ece1a5bf060f0f3900d03cb3dc808a6fc10050229a6c09568",
+      "size": 820329,
+      "sha256": "2d1a2f5433e6860eee27d2d89543f29e8c7ccd57e92999ae0801e21dc255ca17",
       "url": "aesthetica.weytheme",
       "versions": [
         {
@@ -333,7 +356,7 @@
     {
       "id": "chitter",
       "name": "Chitter",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "fdigl",
       "summary": "Your chat as a thread of posts, with likes, replies and a Scene tab.",
       "needs": "0.10.0",
@@ -346,6 +369,13 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.3",
+          "notes": [
+            "WT's Hide Chat Avatars hides every picture now, without leaving a gap",
+            "The message number, timer and token count show on every message"
+          ]
+        },
         {
           "version": "1.0.2",
           "notes": [
@@ -375,8 +405,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 320766,
-      "sha256": "187559d2a6854c64399a9e91e54c2cf7e71a25dee0c9b31e4a2c32b14ee52e09",
+      "size": 321563,
+      "sha256": "289f662617180023f72fbc8b095309b266fcfddeb41ee0c24681af704dc00dac",
       "url": "chitter.weytheme",
       "versions": [
         {
@@ -417,7 +447,7 @@
     {
       "id": "discord-look",
       "name": "Discord",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "fdigl",
       "summary": "Discord's own colors, dark and light, in three layouts.",
       "needs": "0.10.0",
@@ -429,6 +459,14 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.3",
+          "notes": [
+            "WT's Hide Chat Avatars hides every picture now, without leaving a gap",
+            "The message number, timer and token count show on every message",
+            "The swipe arrows stay lined up in every chat style"
+          ]
+        },
         {
           "version": "1.0.2",
           "notes": [
@@ -451,8 +489,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 728679,
-      "sha256": "c5688efdda9146990c6bca6e56d34ba9de909cdf1b4a8618b14fa23fe68f51d7",
+      "size": 730704,
+      "sha256": "4f9301ce1e95d26d9484d6fe7db4bf35f7642e2a8762c84581450098eaa6df24",
       "url": "discord-look.weytheme",
       "versions": [
         {
@@ -572,7 +610,7 @@
     {
       "id": "farmdew",
       "name": "Farmdew",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "fdigl",
       "summary": "Timber frames, parchment and a toolbar, with trims that follow the seasons.",
       "needs": "0.7.0",
@@ -584,6 +622,13 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.6",
+          "notes": [
+            "Hide Chat Avatars no longer leaves a gap next to the text, and works in the Discord layout too",
+            "The swipe arrows no longer sit on top of the text"
+          ]
+        },
         {
           "version": "1.0.5",
           "notes": [
@@ -640,8 +685,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 882945,
-      "sha256": "06208514792fddd8a5520fe1f599c4e16313bc42169c46fc22bd6c101bb3eb56",
+      "size": 884029,
+      "sha256": "befe564c1b649c568c4389f2333f90537d809313346ad757267c96084bcc5cc6",
       "url": "farmdew.weytheme",
       "versions": [
         {
@@ -710,7 +755,7 @@
     {
       "id": "fourteen-online",
       "name": "Fourteen Online",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "fdigl",
       "summary": "Your chat as an online RPG, with a party list, a hotbar and a model set.",
       "needs": "0.10.0",
@@ -722,6 +767,12 @@
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.5",
+          "notes": [
+            "The message number, timer and token count show on every message"
+          ]
+        },
         {
           "version": "1.0.4",
           "notes": [
@@ -773,8 +824,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 878118,
-      "sha256": "42fadf961ebf55324a06b6c01a233c574e82847e24d9610ae32f2726e898e8ac",
+      "size": 878407,
+      "sha256": "6f6db1ec769dd30f48e80a24783b5c375e7b07a85e18013e00315baba84606f6",
       "url": "fourteen-online.weytheme",
       "versions": [
         {
@@ -799,18 +850,25 @@
     {
       "id": "jrpg",
       "name": "JRPG",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "fdigl",
       "summary": "Eleven looks from the golden age of role-playing games, with menus and meters to match.",
       "needs": "0.9.0",
       "description": "Every look has its own message windows, scene headers and extras: hearts for the messages you have left, a ring menu, a corkboard of your latest characters and more. Pick between WT's top bar, a game menu at the side or one behind a button. Options has colored RP text, an easy-to-read font and pixel pictures. All looks work in the Discord layout.",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "tags": [
         "pixel",
         "retro",
         "full layout"
       ],
       "changes": [
+        {
+          "version": "1.0.3",
+          "notes": [
+            "Hide Chat Avatars no longer leaves a gap next to the text, and works in the Discord layout too",
+            "The swipe arrows no longer sit on top of the text"
+          ]
+        },
         {
           "version": "1.0.2",
           "notes": [
@@ -845,8 +903,8 @@
       ],
       "released": "2026-12-27",
       "code": true,
-      "size": 2087108,
-      "sha256": "dbef65550577bc947e6fb02787f4b3486bf5192282ffa57abf7ff8fdd171d2b5",
+      "size": 2089727,
+      "sha256": "db7e6fdf763ec6c40dfd9e2e1436a1d944d420143e2fa5696252e175cc893b06",
       "url": "jrpg.weytheme",
       "versions": [
         {

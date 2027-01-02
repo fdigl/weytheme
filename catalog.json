@@ -2101,7 +2101,7 @@
     },
     {
       "id": "warwolves",
-      "name": "WARWOLVES",
+      "name": "Warwolves",
       "version": "1.0.0",
       "author": "fdigl",
       "summary": "Drop in with the pack.",
@@ -2124,13 +2124,13 @@
       ],
       "released": "2027-01-02",
       "code": true,
-      "size": 792868,
-      "sha256": "5d07a7332b7793307f91fa41ea0495f68d83d077f611b9c4b4d9c5f9132f7067",
+      "size": 792817,
+      "sha256": "45a142b30875c5fe1f7837b0cad8c85806f93af5287fa6338419e7962e36e950",
       "url": "warwolves.weytheme",
       "versions": [
         {
           "label": "Gold",
-          "theme": "WARWOLVES Gold",
+          "theme": "Warwolves Gold",
           "preview": "previews/warwolves-1.webp",
           "wide": "previews/warwolves-1-wide.webp",
           "scene": "Warehouse.avif",
@@ -2144,7 +2144,7 @@
         },
         {
           "label": "Blue",
-          "theme": "WARWOLVES Blue",
+          "theme": "Warwolves Blue",
           "preview": "previews/warwolves-2.webp",
           "wide": "previews/warwolves-2-wide.webp",
           "scene": "Shipyard.avif",
@@ -2158,7 +2158,7 @@
         },
         {
           "label": "Red",
-          "theme": "WARWOLVES Red",
+          "theme": "Warwolves Red",
           "preview": "previews/warwolves-3.webp",
           "wide": "previews/warwolves-3-wide.webp",
           "scene": "Trainyard.avif",
@@ -2172,7 +2172,7 @@
         },
         {
           "label": "Green",
-          "theme": "WARWOLVES Green",
+          "theme": "Warwolves Green",
           "preview": "previews/warwolves-4.webp",
           "wide": "previews/warwolves-4-wide.webp",
           "scene": "Forest.avif",
